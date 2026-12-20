@@ -2,7 +2,7 @@
 
 #I used some of my activities and code challege
 #I created new examples
-
+#
 
 import os
 
@@ -88,7 +88,7 @@ def print_program():
         elif choice == "2":
             print("\n--- ESCAPE SEQUENCE ---")
             print("Escape sequences modify the behaviour of a linear formatted string.")
-            print("\nExamples:")
+            print("\nExamples:") #from activity 4
             print(r"\n - Creates a new line")
             print(r"\t - Adds a tab space")
             print(r"\" - insert double quotation")
@@ -113,7 +113,7 @@ def print_program():
         elif choice == "4":
             break
         else:
-            print("Invalid choice! Please make sre your number is ranging 1-4 only")
+            print("Invalid choice! Please make sure your number is ranging 1-4 only")
         pause()
 
 
@@ -133,19 +133,17 @@ def variables_program():
             print("\n--- STRING ---")
             print("A string is a data type used to store text.")
             print("\nExample:")
-            print("name = 'Peter'")
-            print("print(name)")
-            print("\nOutput: Peter")
+            print("name = 'Megumi'")
+        
 
         elif choice == "2":
             print("\n--- FLOAT AND INTEGER ---")
             print("Integer: Stores whole numbers.")
             print("Float: Stores decimal numbers.")
             print("\nExample:")
-            print("age = 22")
-            print("height = 1.75")
-            print("print(age)")
-            print("print(height)")
+            print("age = 18")
+            print("height = 1.41")
+
 
         elif choice == "3":
             print("\n--- BOOLEAN ---")
@@ -160,13 +158,13 @@ def variables_program():
             print("\n--- FIXED or EVER CHANGING ---")
             print("Fixed: Stores values already assigned in the program. \nEver Changing: Stores values entered by the user during program execution.")
             print("\nExample: \nTHIS IS STATIC OR FIXED")
-            print('name_s = "Peter Parker" \nage_s = "22")')
+            print('name_s = "Lourdes Maria Elaine A. Javelosa" \nage_s = "18")')
             print('\nprint("Hello, my name is", name_s, "and I am ", age_s, "years old")')
             print("")
             print('THIS IS DYNAMIC OR EVER CHANGING \nname_d = input("What is your name ? --> ") \nage_d = int(input("How old are you? ---> "))')
             print('\nprint("Hello, my name is", name_d, "and I am ", age_d, "years old")')
             print("\nOutput: ")
-            print("THIS IS STATIC \n Hello, my name is Peter Parker and I am  22 years old")
+            print("THIS IS STATIC \n Hello, my name is Lourdes Maria Elaine A. Javelosa and I am  18 years old")
             print("\nTHIS IS DYNAMIC")
             name_d = input("What is your name ? --> ")
             while True:
@@ -181,9 +179,8 @@ def variables_program():
         elif choice == "5":
             break
         else:
-            print("Invalid choice! Please make sre your number is ranging 1-4 only")
+            print("Invalid choice! Please make sure your number is ranging 1-5 only")
         pause()
-
 
 #3. OPERATORS
 def operators_program():
@@ -199,7 +196,7 @@ def operators_program():
         if choice == "1":
             print(" ")
             print("ARITHMETIC OPERATORS ---")
-            print("Just math it performs what's supposed to do. \n example: .")
+            print("Just like mathematics symbols, it performs what's supposed to do. \n example: .")
             print("+ Addition")
             print("- Subtraction")
             print("* Multiplication")
@@ -207,7 +204,7 @@ def operators_program():
             print("% Modulus")
             print("// Floor Division")
             print("** Exponentiation")
-            print(" ")
+            print(" ") #from activity 5
             print("Example: \na = 11 \nb = 7 sum = a + b \ndiff = a - b \nmultiply = a * b \ndivide = a / b \nmodulus = a % b \nexponent = a ** b \nfloor_div = a // b")
             print('\nprint("The sum of",a," +", b," is",sum) \nprint("The difference of",a," -", b," is",diff) \nprint("The product of",a," x", b," is",multiply) \nprint("The quotient of",a," /", b," is",divide) \nprint("The remainder of",a," %", b," is",modulus) \nprint("The exponent of",a," **", b," is",exponent) \nprint("The floor division of",a," //", b," is",floor_div)')
             print(" ")
@@ -238,7 +235,7 @@ def operators_program():
         elif choice == "4":
             break
         else:
-            print("Invalid choice! Please make sre your number is ranging 1-4 only")
+            print("Invalid choice! Please make sure your number is ranging 1-4 only")
         pause()
 #4. CONDITIONS 
 def conditions_program():
@@ -257,8 +254,8 @@ def conditions_program():
             print("Executes a block of code if a condition is True.")
             print("\nExample:")
             print('username = "sushimegumi"')
-            print("if username = sushimegumi:")
-            print('    print("Correct username ")')
+            print('if username == "sushimegumi":')
+            print('    print("Correct username")')
             print("\nOutput:\ncorrect username")
 
         elif choice == "2":
@@ -266,18 +263,18 @@ def conditions_program():
             print("Means 'else if'.")
             print("Checks another condition if the previous one is False.")
             print("\nExample:")
-            print("grade = 85")
+            print("grade = 68")
             print("if grade >= 75:")
             print("    print('Passed')")
             print("elif grade <= 74:")
             print("    print('Failed')")
-            print("\nOutput: Passed")
+            print("\nOutput: Failed")
 
         elif choice == "3":
             print("\n--- ELSE STATEMENT ---")
             print("Executes when all previous conditions are False.")
             print("\nExample:")
-            print("\nstars = 41")
+            print("\nstars = 21")
             print("if stars >= 100:")
             print('    print("Mythical Immortal")')
             print("elif stars >= 50:")
@@ -286,15 +283,13 @@ def conditions_program():
             print('    print("Mythical Honor")')
             print("else:")
             print('    print("Mythic")')
-            print("\nOutput:\nMythical Honor")
+            print("\nOutput:\nMythic")
             
         elif choice == "4":
             break
         else:
-            print("Invalid choice! Please make sre your number is ranging 1-4 only")
+            print("Invalid choice! Please make sure your number is ranging 1-4 only")
         pause()
-
-
 
 #5. LOOPS 
 def loops_program():
@@ -350,7 +345,7 @@ def loops_program():
         elif choice == "5":
             break
         else:
-            print("Invalid choice! Please make sre your number is ranging 1-5 only")
+            print("Invalid choice! Please make sure your number is ranging 1-5 only")
         pause()
 
 #6. LISTS 
@@ -522,7 +517,7 @@ def lists_program():
         elif choice == "5":
             break
         else:
-            print("Invalid choice! Please make sre your number is ranging 1-5 only")
+            print("Invalid choice! Please make sure your number is ranging 1-5 only")
         pause()
 
 
